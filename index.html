@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Supervisor Matching Tool</title>
+    <style>
+        /* This CSS makes the embedded site fill the entire page */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; /* Hides scrollbars from the container page */
+        }
+        .iframe-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none; /* Removes the default border around the iframe */
+        }
+    </style>
+</head>
+<body>
+    <!-- This is the crucial part. It embeds your PythonAnywhere site. -->
+    <!-- Make sure to use your correct PythonAnywhere URL here. -->
+    <iframe class="iframe-container" src="https://cantaf98.pythonanywhere.com/"></iframe>
+</body>
+</html>
